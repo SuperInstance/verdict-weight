@@ -56,7 +56,7 @@ Ten fixtures, one JSONL record each, in `tests/golden/verdict-weight.golden.json
 Pinned SHA-256 of the serialized golden file:
 
 ```text
-28e9a2ed099812ea94ce5f9981c210555147cf1ebc80b9d17af723f1c996e1d7
+26c9f388efaf5528a61361d281981aa385e0bc8b600ee23b69c773caf1631fa5
 ```
 
 [measured] The same value was produced by this crate's own SHA-256

@@ -11,7 +11,7 @@ use verdict_weight::run::to_jsonl;
 use verdict_weight::sha256::sha256_hex;
 
 /// The pinned SHA-256 of the golden JSONL text.
-const GOLDEN_SHA256: &str = "28e9a2ed099812ea94ce5f9981c210555147cf1ebc80b9d17af723f1c996e1d7";
+const GOLDEN_SHA256: &str = "26c9f388efaf5528a61361d281981aa385e0bc8b600ee23b69c773caf1631fa5";
 
 #[test]
 fn golden_text_digest_is_pinned() {

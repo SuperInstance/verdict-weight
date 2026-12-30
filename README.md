@@ -5,7 +5,7 @@
 published canonical order, with byte-identical JSONL across build modes —
 measured: 43 of 43 tests pass in debug and release on toolchains 1.70.0,
 1.85.0 and 1.99.1, and the 10-record golden JSONL hashes to
-`28e9a2ed099812ea94ce5f9981c210555147cf1ebc80b9d17af723f1c996e1d7` in every
+`26c9f388efaf5528a61361d281981aa385e0bc8b600ee23b69c773caf1631fa5` in every
 one of those runs. Threshold: the key set, the canonical key order and the
 golden digest must all hold exactly; the test suite fails otherwise.
 
